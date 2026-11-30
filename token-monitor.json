@@ -1,7 +1,7 @@
 {
   "source": "token-monitor-hub",
-  "fetchedAt": "2026-11-30T09:56:48.320Z",
-  "hubUpdatedAt": "2026-11-30T09:56:48.037Z",
+  "fetchedAt": "2026-11-30T23:12:10.273Z",
+  "hubUpdatedAt": "2026-11-30T23:12:09.998Z",
   "staleAfterMs": 600000,
   "deviceCount": 2,
   "periods": {
@@ -10,8 +10,8 @@
       "costUsd": 0
     },
     "month": {
-      "totalTokens": 11054958381,
-      "costUsd": 464.498382
+      "totalTokens": 0,
+      "costUsd": 0
     },
     "allTime": {
       "totalTokens": 24698351903,
