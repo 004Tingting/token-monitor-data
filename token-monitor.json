@@ -1,7 +1,7 @@
 {
   "source": "token-monitor-hub",
-  "fetchedAt": "2026-12-11T21:26:52.570Z",
-  "hubUpdatedAt": "2026-12-11T21:26:52.413Z",
+  "fetchedAt": "2026-12-12T11:23:24.833Z",
+  "hubUpdatedAt": "2026-12-12T11:23:24.628Z",
   "staleAfterMs": 600000,
   "deviceCount": 2,
   "periods": {
@@ -15,7 +15,7 @@
     },
     "allTime": {
       "totalTokens": 26328902716,
-      "costUsd": 1245.272222
+      "costUsd": 1252.471534
     }
   },
   "daily": [
