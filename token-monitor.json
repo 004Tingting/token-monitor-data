@@ -1,30 +1,24 @@
 {
   "source": "token-monitor-hub",
-  "fetchedAt": "2026-12-15T03:39:19.447Z",
-  "hubUpdatedAt": "2026-12-15T03:39:19.276Z",
+  "fetchedAt": "2026-12-15T23:51:29.696Z",
+  "hubUpdatedAt": "2026-12-15T23:51:29.545Z",
   "staleAfterMs": 600000,
   "deviceCount": 2,
   "periods": {
     "today": {
-      "totalTokens": 225419427,
-      "costUsd": 73.20322
+      "totalTokens": 35672135,
+      "costUsd": 1.304768
     },
     "month": {
-      "totalTokens": 2268472324,
-      "costUsd": 406.783411
+      "totalTokens": 2587717162,
+      "costUsd": 496.582605
     },
     "allTime": {
-      "totalTokens": 27395537540,
-      "costUsd": 1563.504801
+      "totalTokens": 27714782378,
+      "costUsd": 1653.303995
     }
   },
   "daily": [
-    {
-      "date": "2026-11-15",
-      "tokens": 813311508,
-      "cost": 38.93378404212002,
-      "activeTimeMs": 77967902
-    },
     {
       "date": "2026-11-16",
       "tokens": 87434443,
@@ -195,9 +189,15 @@
     },
     {
       "date": "2026-12-15",
-      "tokens": 222187434,
-      "cost": 72.82021764329606,
-      "activeTimeMs": 18713455
+      "tokens": 508992130,
+      "cost": 161.6976457070098,
+      "activeTimeMs": 42827002
+    },
+    {
+      "date": "2026-12-16",
+      "tokens": 35672135,
+      "cost": 1.3047681868120002,
+      "activeTimeMs": 4972810
     }
   ],
   "monthly": [
@@ -233,9 +233,9 @@
     },
     {
       "month": "2026-12",
-      "tokens": 2183744265,
-      "cost": 406.01469897301297,
-      "activeTimeMs": 184587750
+      "tokens": 2506221096,
+      "cost": 496.19689522353866,
+      "activeTimeMs": 213674107
     }
   ]
 }
