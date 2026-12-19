@@ -1,7 +1,7 @@
 {
   "source": "token-monitor-hub",
-  "fetchedAt": "2026-12-19T02:27:41.629Z",
-  "hubUpdatedAt": "2026-12-19T02:27:41.386Z",
+  "fetchedAt": "2026-12-19T08:25:06.066Z",
+  "hubUpdatedAt": "2026-12-19T08:25:05.910Z",
   "staleAfterMs": 600000,
   "deviceCount": 2,
   "periods": {
@@ -195,9 +195,9 @@
     },
     {
       "date": "2026-12-19",
-      "tokens": 75472572,
-      "cost": 33.437108441278,
-      "activeTimeMs": 8274742
+      "tokens": 75857003,
+      "cost": 33.572893181489,
+      "activeTimeMs": 8336604
     }
   ],
   "monthly": [
@@ -233,9 +233,9 @@
     },
     {
       "month": "2026-12",
-      "tokens": 3140800110,
-      "cost": 876.6386205788166,
-      "activeTimeMs": 251237689
+      "tokens": 3141184541,
+      "cost": 876.7744053190276,
+      "activeTimeMs": 251299551
     }
   ]
 }
