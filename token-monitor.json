@@ -1,7 +1,7 @@
 {
   "source": "token-monitor-hub",
-  "fetchedAt": "2026-12-31T17:11:06.463Z",
-  "hubUpdatedAt": "2026-12-31T17:11:06.147Z",
+  "fetchedAt": "2026-12-31T22:40:00.222Z",
+  "hubUpdatedAt": "2026-12-31T22:40:00.023Z",
   "staleAfterMs": 600000,
   "deviceCount": 2,
   "periods": {
